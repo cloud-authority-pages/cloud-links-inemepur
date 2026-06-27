@@ -1,0 +1,9 @@
+/* TEAM */
+Company: VaalPac
+Website: https://vaalpac.co.za/
+Location: Duncanville, Vereeniging
+
+//* SITE */
+Published: 2026-06-27
+Language: English
+Doctype: HTML5
